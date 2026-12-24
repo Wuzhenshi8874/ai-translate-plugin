@@ -4,6 +4,9 @@
 
 # 🌐 AI 翻译增强插件
 
+**中文** | [English](README.en.md) | [Русский](README.ru.md)
+
+
 > ✨ 为 AyuGram / exteraGram 打造的多引擎 AI 翻译增强插件，让跨语言聊天更自然、更顺畅！
 
 ## ⬇️ 下载
