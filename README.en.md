@@ -2,7 +2,7 @@
 
 [中文](README.md) | **English** | [Русский](README.ru.md)
 
-**Current version: v1.8.1** — [⬇️ Download ai_translate.plugin](https://github.com/Wuzhenshi8874/ai-translate-plugin/releases/download/v1.8.1/ai-translate.plugin)
+**Current version: v1.8.1** — [⬇️ Download ai-translate.plugin](https://github.com/Wuzhenshi8874/ai-translate-plugin/releases/download/v1.8.1/ai-translate.plugin)
 
 A multi-engine translation plugin for **AyuGram / exteraGram**. Translations are shown side by side with the original text (bilingual view), and if one engine fails it automatically falls back to the next. Supported engines: Google, OpenAI-compatible AI, DeepL, Yandex, and Telegram's built-in translation.
 

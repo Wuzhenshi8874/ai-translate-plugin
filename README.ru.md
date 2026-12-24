@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md) | **Русский**
 
-**Текущая версия: v1.8.1** — [⬇️ Скачать ai_translate.plugin](https://github.com/Wuzhenshi8874/ai-translate-plugin/releases/download/v1.8.1/ai-translate.plugin)
+**Текущая версия: v1.8.1** — [⬇️ Скачать ai-translate.plugin](https://github.com/Wuzhenshi8874/ai-translate-plugin/releases/download/v1.8.1/ai-translate.plugin)
 
 Многоязычный плагин перевода для **AyuGram / exteraGram** с несколькими движками. Перевод показывается рядом с оригиналом (двуязычный режим), а если один движок не сработал — автоматически подключается запасной. Поддерживаются: Google, AI с OpenAI-совместимым API, DeepL, Yandex и встроенный перевод Telegram.
 
